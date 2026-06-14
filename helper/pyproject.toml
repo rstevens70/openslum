@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "open-slum-papers"
-version = "0.1.0"
+dynamic = ["version"]
 description = "Tiny portable helper for open-slum.org mirror discovery, paper search/download, extraction, and B-artifact scaffolding. No superpowers or special frameworks required."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -16,6 +16,9 @@ dependencies = [
 
 [project.scripts]
 slum-papers = "open_slum_papers.cli:main"
+
+[tool.hatch.version]
+path = "src/open_slum_papers/__init__.py"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/open_slum_papers"]
