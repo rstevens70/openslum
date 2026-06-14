@@ -103,3 +103,7 @@ This is a narrow, focused deliverable (skill + tiny helper) after the approved d
 See the design notes under `docs/superpowers/`. The skill and helper are versioned together (currently 0.1.0). Ethics/legal disclaimers in the skill are mandatory on first use in a session.
 
 For the most up-to-date usage, always start with `open-slum-skill.md` + the example skeleton + `slum-papers --help`.
+
+## Development
+
+This project was created using Grok Build (xAI) and the Superpowers skills framework for disciplined agentic development (brainstorming with visual companion, writing-plans, subagent-driven-development with two-stage reviews, verification-before-completion, and finishing-a-development-branch).
