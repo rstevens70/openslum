@@ -1,2 +1,7 @@
 .superpowers/
 papers-memory/
+
+__pycache__/
+*.egg-info/
+dist/
+build/
