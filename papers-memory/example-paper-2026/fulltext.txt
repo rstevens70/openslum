@@ -1,0 +1,1 @@
+(This is a skeleton example. In a real run, `slum-papers extract --pdf ... --out .../fulltext.txt` would write the paper's cleaned text content here for the synthesis step and future RAG/fallback use.)
